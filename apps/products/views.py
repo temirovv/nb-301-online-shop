@@ -5,7 +5,6 @@ from django.db.models import Count
 from .models import Banner, Category, Brand
 from .serializers import BannerModelSerializer, CategoryModelSerializer, BrandModelSerializer
 
-
 class BannerModelViewSet(ReadOnlyModelViewSet):
     queryset = Banner.objects.filter(is_active=True)
     serializer_class = BannerModelSerializer
